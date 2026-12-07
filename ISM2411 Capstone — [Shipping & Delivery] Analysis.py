@@ -3,7 +3,7 @@
 #Date:   [12/6/2026]
 
 #Business Questions:
- # 1. "Which product category drove the most revenue, and was that consistent across all four regions?"
+ # 1. "Which carrier had the highest and lowest on - time delivery rate?"
 
  # 2. "Which carrier has the highest average freight cost per shipment?2"
   

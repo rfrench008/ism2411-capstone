@@ -1,5 +1,8 @@
 # ISM2411 Capstone - Shipping and Delivery Analysis
 
+# Video Presentation
+The video and error message was emailed to the professor since YouTube put a 24 hour restriction on channel creation.
+
 # AI disclosure:
 
 Ai was used to help reword senetnce structure to make it sound more acedemic, revice work  
@@ -32,4 +35,3 @@ Dalles at 0.75 days, Atlanta at 0.36 days
 
 The company should use Coastal Express for shipments that need to be shipped fast and there needs to be investagition of the cause of delivery delays at the Dallas warehouse.
 
-# Video Presentation
