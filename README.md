@@ -2,7 +2,7 @@
 
 # AI disclosure:
 
-Ai was used to help reword senetnce structure to make it sound more acedemic and revise work once it was done. 
+Ai was used to help reword senetnce structure to make it sound more acedemic, revice work  
 
 # Project Overview
 The project goes over shipping and delivery to evaluate the carrier performance, freight costs, and warehouse delivery delays using Python.

@@ -5,11 +5,11 @@
 #Business Questions:
  # 1. "Which product category drove the most revenue, and was that consistent across all four regions?"
 
- # 2. "Your question 2"
+ # 2. "Which carrier has the highest average freight cost per shipment?2"
   
- # 3. "Your question 3"
+ # 3. "Which warehouse has the highest average delivery delay in days?"
 
-
+# AI disclouse: Ai was used to help reword senetnce structure to make it sound more acedemic and revise work once it was done.
 
 from pathlib import Path
 
