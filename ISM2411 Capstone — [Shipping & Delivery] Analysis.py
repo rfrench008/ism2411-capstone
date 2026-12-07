@@ -17,6 +17,10 @@ import pandas as pd
 
 import matplotlib.pyplot as plt
 
+# Create a folder for chart outputs
+CHARTS_DIR = Path(__file__).resolve().parent / "charts"
+CHARTS_DIR.mkdir(exist_ok=True)
+
 # ── 1. LOAD ───────────────────────────────────────────────────
 DATA_FILE = Path(__file__).resolve().parent /"data" / "capstone_shipments.csv"   # ← your dataset's file
 df = pd.read_csv(DATA_FILE)
@@ -137,7 +141,7 @@ plt.ylabel("On-Time Delivery Rate (%)")
 plt.ylim(0, 100)
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig(DATA_FILE.parent / "carrier_performance.png", dpi=150, bbox_inches="tight")
+plt.savefig(CHARTS_DIR / "carrier_performance.png", dpi=150, bbox_inches="tight")
 plt.show()
 
 # Finding: Coastal Express has the highest on-time delivery rate at 92.48%. Gulf Parcel had the lowest at 61.53%.
@@ -159,7 +163,7 @@ plt.xlabel("Carrier")
 plt.ylabel("Average Freight Cost ($)")
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig(DATA_FILE.parent / "average_freight.png", dpi=150, bbox_inches="tight")
+plt.savefig(CHARTS_DIR / "average_freight.png", dpi=150, bbox_inches="tight")
 plt.show()
 
 # Finding: After excluding negative freight costs, Coastal Express had the highest average freight cost at $89.19, while Gulf Parcel had the lowest at $50.39.
@@ -179,7 +183,7 @@ plt.xlabel("Warehouse")
 plt.ylabel("Average Delivery Delay (days)")
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig(DATA_FILE.parent / "warehouse_delay.png")
+plt.savefig(CHARTS_DIR / "warehouse_delay.png", dpi=150, bbox_inches="tight")
 plt.show()
 
 #Finding: Dallas had the highest average delivery delay at 0.75 days. Atlanta had the lowest at 0.36 days.

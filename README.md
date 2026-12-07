@@ -5,7 +5,7 @@ The video and error message was emailed to the professor since YouTube put a 24 
 
 # AI disclosure:
 
-Ai was used to help reword senetnce structure to make it sound more acedemic, revice work  
+Ai was used to help reword senetence structure to make it sound more acedemic revised and gave advice on bugged code.
 
 # Project Overview
 The project goes over shipping and delivery to evaluate the carrier performance, freight costs, and warehouse delivery delays using Python.
